@@ -5,7 +5,7 @@ For my thesis, I examine candidate/party relations on social media during an ele
 
 This repository contains all the code that I am using to conduct this research. There are three main steps:
 
-1. `retrieve-accounts`, where I search for candidates' and parties' Twitter accounts
+1. [`retrieve-accounts`](https://github.com/florence-nocca/spanish-elections/wiki/retrieve-accounts), where I search for candidates' and parties' Twitter accounts
 
 2. `retrieve-tweets`, where I retrieve candidates' and parties' tweets during the official campaign (from Dec 4th to Dec 18th)
 
