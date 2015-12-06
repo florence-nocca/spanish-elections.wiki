@@ -4,7 +4,7 @@ Retrieving accounts consists in three main steps. First, the creation of a csv d
 ## extract_candidates
 The Spanish State published two candidates' list, the first on November 18th ([BOE - Nov 18](https://www.boe.es/diario_boe/xml.php?id=BOE-A-2015-12471)), from which the first database was generated, and an updated version on November 24th ([BOE - Nov 24](https://www.boe.es/diario_boe/xml.php?id=BOE-A-2015-12734)), with the corresponding database (candidates-database.csv), that will be used later on.
 
-[ extract_candidates.py](https://github.com/florence-nocca/spanish-elections/blob/731b9bc941227d9eb46ccd1568b0e829e62e41ea/retrieve-accounts/extract_candidates.py) is the program used to generate the final database from the xml version of the BOE.
+[ extract_candidates.py](https://github.com/florence-nocca/spanish-elections/blob/master/retrieve-accounts/extract_candidates.py) is the program used to generate the final database from the xml version of the BOE.
 
 ## retrieve_accounts
 [retrieve_accounts.py](https://github.com/florence-nocca/spanish-elections/blob/master/retrieve-accounts/retrieve_accounts.py) writes in a text file several possible Twitter accounts for each candidate after running a web search on Twitter, with all possible combinations of each candidate' first and last names. For instance, if a candidate has two first names and three last names, searching for all five names together is not likely to bring any results, as candidates generally use two names in their Twitter account. Using all possible combinations permits to increase the chance to find the correct Twitter account. At this stage, we obtain a table for each candidate containing several accounts.
