@@ -15,3 +15,11 @@ All possible accounts retrieved with [merge.py](https://github.com/florence-nocc
 
 ## select_accounts
 The last step is to select automatically the most plausible account for each candidate. This is done in [select_accounts.py](https://github.com/florence-nocca/spanish-elections/blob/master/retrieve-accounts/select_accounts.py).
+
+### getScoreTweets()
+A first function retrieves the last page of each possible account and scores the tweets using a dictionary. The dictionary is composed of words with a certain weight, depending on the probability that this word is used in the specific context of the Spanish general elections. For instance, a word such as "congress" is a political word and thus indicates a degree of politicization in the tweet, but can be used in another context (in another country or for another elections). On the contrary, a word "20D", which is referring to the election date (December the 20th) has a higher probability to be used while referring to these specific elections and hence has a greater weight than "congress". To avoid the score to increase to quickly, we decided to halve the weight of a word each time it is used. For instance, if a word has a certain weight w and is used n times, the final score would be : 
+score = w/1 + w/2 + .... + w/(n)
+Consequently, we obtained the score by using the formula of a geometric series.
+
+### getScorePseudo()
+A second function computes the distance between all possible pseudos and the candidate's name for accounts that are above a certain threshold of politicization (defined in the function getScoreTweets()).
