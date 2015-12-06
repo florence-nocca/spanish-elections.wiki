@@ -28,4 +28,4 @@ Consequently, we obtain the score by using the formula of a geometric series. As
 A second function computes the distance between all possible pseudos and the candidate's name for accounts that are above a certain threshold of politicization (defined in the function getScoreTweets()), using the program [string_metric.py](https://github.com/florence-nocca/spanish-elections/blob/master/retrieve-accounts/string_metric.py).
 
 ### selectAccounts()
-The final score is calculated as the mean of the politicization and the pseudo scores. As a same account can match with several candidates, the selectAccounts() function assignes to each candidate one by trying to minimize the regret for each couple (candidate, account). 
+The final score is calculated as the mean of the politicization and the pseudo scores. As a same account can match with several candidates, the selectAccounts() function assignes to each candidate one account by trying to minimize the regret for each couple (candidate, account). 
