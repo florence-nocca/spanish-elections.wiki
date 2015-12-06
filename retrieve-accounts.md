@@ -2,7 +2,7 @@
 Retrieving accounts consists in three main steps. First, the creation of a csv database containing the candidates from the list published in the Official State Gazette (_Boletín Oficial del Estado_ - BOE). Then, from this database, a web search is run to find several Twitter accounts for each candidate. Finally, an unique Twitter account is selected for each candidate.
 
 ## extract_candidates
-The Spanish State published two candidates' list, the first on November 18th ([BOE - Nov 18](https://github.com/florence-nocca/spanish-elections/blob/731b9bc941227d9eb46ccd1568b0e829e62e41ea/retrieve-accounts/candidates_list_old.xml)), from which the first database was generated ([candidates_database_old.csv](https://github.com/florence-nocca/spanish-elections/blob/731b9bc941227d9eb46ccd1568b0e829e62e41ea/retrieve-accounts/candidates_database_old.csv)), and an updated version on November 24th ([BOE - Nov 24](https://github.com/florence-nocca/spanish-elections/blob/731b9bc941227d9eb46ccd1568b0e829e62e41ea/retrieve-accounts/candidates_list.xml)), with the corresponding database ([candidates_database.csv](https://github.com/florence-nocca/spanish-elections/blob/731b9bc941227d9eb46ccd1568b0e829e62e41ea/retrieve-accounts/candidates_database.csv)), that will be used later on.
+The Spanish State published two candidates' list, the first on November 18th ([BOE - Nov 18](https://www.boe.es/diario_boe/xml.php?id=BOE-A-2015-12471)), from which the first database was generated, and an updated version on November 24th ([BOE - Nov 24](https://www.boe.es/diario_boe/xml.php?id=BOE-A-2015-12734)), with the corresponding database (candidates-database.csv), that will be used later on.
 
 [ extract_candidates.py](https://github.com/florence-nocca/spanish-elections/blob/731b9bc941227d9eb46ccd1568b0e829e62e41ea/retrieve-accounts/extract_candidates.py) is the program used to generate the final database from the xml version of the BOE.
 
@@ -14,4 +14,4 @@ We initially wanted to run a web search on DuckDuckGo and Google too, but unfort
 All possible accounts retrieved with [merge.py](https://github.com/florence-nocca/spanish-elections/blob/master/retrieve-accounts/merge.py) using either Twitter or searx are then merged in a single file containing for each candidate a table with all possible accounts.
 
 ## select_accounts
-The last step is to select automatically the most plausible account for each candidate. 
+The last step is to select automatically the most plausible account for each candidate. This is done in [select_accounts.py](https://github.com/florence-nocca/spanish-elections/blob/master/retrieve-accounts/select_accounts.py).
