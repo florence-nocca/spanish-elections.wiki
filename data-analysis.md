@@ -1,6 +1,6 @@
 ## Graphs
 
-The file "Graphs" contains all the relations/retweets graphs as well as the wordclouds that we present in our Master's Thesis. Graphs are entitled according to the following pattern: 
+The file [`Graphs`](https://github.com/florence-nocca/spanish-elections/tree/master/data-analysis/Graphs) contains all the relations/retweets graphs as well as the wordclouds that we present in our Master's Thesis. Graphs are entitled according to the following pattern: 
 
 _graph-type_party+region_.pdf
 
