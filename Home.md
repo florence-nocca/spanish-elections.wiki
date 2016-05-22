@@ -9,4 +9,4 @@ This repository contains all the code that I am using to conduct this research. 
 
 2. [`retrieve-tweets`](https://github.com/florence-nocca/spanish-elections/wiki/retrieve-tweets), where I retrieve candidates' and parties' tweets during the official campaign (from Dec 4th to Dec 20th)
 
-3. `data-analysis`, where I explore the data and analyze the content of the tweets
+3. [`data-analysis`](https://github.com/florence-nocca/spanish-elections/wiki/data-analysis), where I explore the data and analyze the content of the tweets
