@@ -21,6 +21,8 @@ _psoe_ : Socialist Party
 _pdm_ : Podemos
 
 ### Regions
+_all_ : all regions
+
 _mad_ : Madrid
 
 _clm_ : Castilla-La Mancha
